@@ -204,4 +204,10 @@ See https://diguage.github.io/asciidoctor-carousels[examples^].
 |Asciidoctor
 |An Asciidoctor extension that turns links in the comment of the source block into an active anchor.
 See https://diguage.github.io/asciidoctor-comment-links/[examples^].
+
+|https://github.com/plandalf/asciidoctor-plandalf[Asciidoctor Plandalf]
+|Asciidoctor
+|Adds block macros for a Buy button, an inline checkout and a deadline timer to HTML pages.
+Other backends get a link to the checkout.
+Requires a Plandalf account.
 |===
